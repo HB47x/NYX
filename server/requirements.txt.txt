@@ -1,0 +1,2 @@
+# XChaCha20Poly1305 requires cryptography >= 42
+cryptography>=42.0
