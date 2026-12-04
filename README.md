@@ -1,13 +1,13 @@
-# NYX-C2
+# NYX
 
-NYX-C2 is a Command-and-Control (C2) framework developed for research, testing, and educational purposes. It demonstrates how an implant communicates with a C2 server, receives commands, and returns execution results.
+NYX is a Remote Administration framework developed for research, testing, and educational purposes. It demonstrates how an implant communicates with a server, receives commands, and returns execution results.
 
 ## Overview
 
 The project consists of two primary components:
 
-- **Implant:** A Rust-based client responsible for communicating with the C2 server and performing configured operations on the endpoint.
-- **C2 Server:** A Python-based server that manages implant registration, command distribution, and result collection.
+- **Implant:** A Rust-based client responsible for communicating with the Command server and performing configured operations on the endpoint.
+- **Server:** A Python-based server that manages implant registration, command distribution, and result collection.
 
 The project demonstrates several techniques commonly studied in malware analysis and defensive security research.
 
@@ -15,7 +15,7 @@ The project demonstrates several techniques commonly studied in malware analysis
 
 ### 1. Command and Control Communication
 
-- HTTPS-based communication between the implant and C2 server.
+- HTTPS-based communication between the implant and Command server.
 - DNS TXT record-based communication mechanism.
 - Implant registration and identification.
 - Command retrieval and execution-result reporting.
