@@ -3,7 +3,7 @@
 ## First run
 
     pip install -r server/requirements.txt
-    python server/bcn_server.py --bootstrap admin:'<8+ chars>'
+    python server/server.py --bootstrap admin:'<8+ chars>'
 
 The first login with no operators present creates the admin. Subsequent
 operators are made in the Operators window, with a role (`viewer`, `operator`,
