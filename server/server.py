@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# bcn_server.py - multi-tenant beacon C2 server, operator console, implant builder
+# server.py - multi-tenant beacon C2 server, operator console, implant builder
 #
 #   pip install cryptography
-#   python bcn_server.py --zone c2.example.com
+#   python server.py --zone c2.example.com
 #
 # SECTIONS
 #   1 crypto        frame codec, slot recovery
