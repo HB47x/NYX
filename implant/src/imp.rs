@@ -1933,7 +1933,7 @@ fn dns_exchange(
         polls += 1;
         let mut part = dns_query(&sock, &target, &poll_name)?;
         if part.is_empty() {
-            part = dns_query(&sock, &target, &poll_name)?; // one tolerance retry
+            part = dns_query(&sock, &target, &poll_name)?;
             if part.is_empty() {
                 return None;
             }
