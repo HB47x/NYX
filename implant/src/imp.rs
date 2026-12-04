@@ -458,7 +458,7 @@ api_table! {
     GetProcAddress: unsafe extern "system" fn(*mut c_void, *const u8) -> *mut u8 => H_KERNEL32, b"GetProcAddress";
     LoadLibraryA: unsafe extern "system" fn(*const u8) -> *mut c_void => H_KERNEL32, b"LoadLibraryA";
     GetModuleHandleA: unsafe extern "system" fn(*const u8) -> *mut c_void => H_KERNEL32, b"GetModuleHandleA";
-    GetModuleFileNameW: unsafe extern "system" fn(*mut c_void, *mut u16, u32) -> u32 => H_KERNEL32, b"GetModuleFileNameW"; // [FIX 3]
+    GetModuleFileNameW: unsafe extern "system" fn(*mut c_void, *mut u16, u32) -> u32 => H_KERNEL32, b"GetModuleFileNameW";
     GetCurrentProcess: unsafe extern "system" fn() -> *mut c_void => H_KERNEL32, b"GetCurrentProcess";
     GetCurrentThread: unsafe extern "system" fn() -> *mut c_void => H_KERNEL32, b"GetCurrentThread";
     IsDebuggerPresent: unsafe extern "system" fn() -> i32 => H_KERNEL32, b"IsDebuggerPresent";
