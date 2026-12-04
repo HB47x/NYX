@@ -48,14 +48,14 @@ from cryptography.x509.oid import NameOID
 
 # ─────────────────────────────────────────────────────────── constants ──
 VER = 1
-MAX_BODY = 512 * 1024          # was 256K; report frames need headroom
-DL_CHUNK = 96 * 1024           # matches implant CHUNK, 192K on the wire
+MAX_BODY = 512 * 1024
+DL_CHUNK = 96 * 1024
 SLOT = 128
 KEY_SLOT_LEN = 8 + 32 + 1
 KEY_MAGIC = b"BNKEY001"
 BLOB_MAGIC = b"BNBLB001"
 CFG_MAGIC = b"BNCFG001"
-CFG_LEN = 192                  # was 128; widened for a real UA string
+CFG_LEN = 192
 CFG_FIELDS = {"port": (10, 2), "marker": (12, 16), "ua": (64, 96), "sleep": (60, 4)}
 DROP_OFF, DROP_W = 28, 8
 CFG_BUILD = 160
@@ -603,7 +603,7 @@ class Agent:
     last_cmd: str = ""
     busy: str = ""
     dns_buf: bytearray = field(default_factory=bytearray)
-    dns_buf_at: float = 0.0          # [FIX 7] stale-partial guard
+    dns_buf_at: float = 0.0
     dns_pending: str = ""
     dns_cursor: int = 0
 
