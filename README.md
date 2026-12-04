@@ -34,16 +34,6 @@ The project demonstrates several techniques commonly studied in malware analysis
 - Process-related operations.
 - Endpoint information collection.
 
-## Protocol Overview
-
-The project implements the following communication paths:
-
-| Endpoint / Mechanism | Purpose |
-|---|---|
-| `/api/v1/reg` | Implant registration |
-| `/api/v1/cmd` | Command retrieval |
-| `/api/v1/res` | Execution-result submission |
-| DNS TXT | Alternative communication mechanism |
 
 ## Security Considerations
 
