@@ -56,3 +56,6 @@ This project is intended strictly for educational purposes, malware analysis, an
 
 Do not deploy or execute the implant on systems without explicit authorization. The author is not responsible for misuse, damage, or unauthorized activity involving this project.
 
+
+
+🚧 **This project is under development developed. Features and functionality may change.**
