@@ -2839,7 +2839,7 @@ pub fn dll_entry() {
     }
     sleep_j(800);
     init_api();
-    resolve_module_path(); // [FIX 3]
+    resolve_module_path();
     load_cfg();
     load_material();
     unsafe { blind() };
