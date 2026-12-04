@@ -58,4 +58,4 @@ Do not deploy or execute the implant on systems without explicit authorization. 
 
 
 
-🚧 **This project is under development developed. Features and functionality may change.**
+🚧 **This project is under development developed. Features and functionality may change.** 🚧
