@@ -8,16 +8,6 @@ Two components, one protocol. They are versioned together because they share
 A single crate producing three artifacts: a `cdylib`, an `.exe`, and an
 exported `Run` for `rundll32`.
 
-Entry points:
-
-- `main` → `imp::entry` for the exe
-- `DllMain` spawns `imp::dll_entry` on load
-- `Run` blocks in `imp::dll_entry`, because `rundll32` tears the process down
-  the moment it returns
-
-`STARTED` is a `swap` guard so only the first entry path in a process starts a
-loop.
-
 ## Server (`server/`)
 
 Single-file, stdlib plus `cryptography`. SQLite for state, threads for listeners,
