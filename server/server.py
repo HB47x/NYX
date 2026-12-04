@@ -534,7 +534,7 @@ def build_cargo(tenant, profile: dict, cfg: dict, psk: bytes) -> bytes:
     src = Path(profile["dir"])
     if not (src / "Cargo.toml").is_file():
         raise BuildError("template is not a cargo project")
-    (src / "src" / "cfg.rs").unlink(missing_ok=True)   # CFG now comes from the slot
+    (src / "src" / "cfg.rs").unlink(missing_ok=True)
     target = f"{profile['arch']}-pc-windows-msvc"
     proc = subprocess.run(["cargo", "build", "--release", "--target", target],
                           cwd=src, capture_output=True, text=True)
@@ -912,14 +912,14 @@ class Core:
 
         wire = "".join(labels[:-len(tenant["zone"].split(".")) - 1])
         if qtype == 16 and wire:
-            # [FIX 7] a non-hex label is a poll: leave the buffer alone
+
             try:
                 chunk = bytes.fromhex(wire)
             except ValueError:
                 chunk = None
             if chunk is not None:
                 if time.time() - a.dns_buf_at > 90:
-                    a.dns_buf.clear()          # stale partial, start over
+                    a.dns_buf.clear()
                 if a.dns_buf[:1] != bytes([VER]):
                     a.dns_buf.clear()
                 a.dns_buf.extend(chunk)
@@ -949,7 +949,7 @@ class Core:
             chunk = payload[i:i + 255].encode()
             rdata += bytes([len(chunk)]) + chunk
         hdr = qid + b"\x81\x80" + struct.pack(">HHHH", 1, 1 if payload else 0, 0, 0)
-        if not payload:                    # [FIX 7] no record when the answer is empty
+        if not payload:
             return hdr + question
         return hdr + question + b"\xc0\x0c" + struct.pack(">HHIH", 16, 1, 0,
                                                          len(rdata)) + rdata
